@@ -43,7 +43,7 @@ Telegram Bot API: ответ, кнопки, отправка видео/MP3
 
 Команды в Telegram: `/start`, `/help`, `/id`. Их мгновенно обрабатывает Cloudflare Worker.
 
----
+
 
 ## Файлы проекта
 
